@@ -1,0 +1,19 @@
+# Flutter/Dart
+
+# Build directory
+build/
+
+# Flutter/Dart specific files
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-app-version
+.flutter-version
+
+# Other files
+.DS_Store
+*.log
+*.class
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
